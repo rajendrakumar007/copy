@@ -1,5 +1,4 @@
-
-import React, { useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 
 const ForgotPassword = () => {
@@ -8,7 +7,11 @@ const ForgotPassword = () => {
   const [phone, setPhone] = useState("");
   const [success, setSuccess] = useState("");
   const [error, setError] = useState("");
-  const [toast, setToast] = useState({ show: false, type: "info", message: "" });
+  const [toast, setToast] = useState({
+    show: false,
+    type: "info",
+    message: "",
+  });
 
   const showToast = (type, message, ms = 2200) => {
     setToast({ show: true, type, message });
@@ -55,7 +58,9 @@ const ForgotPassword = () => {
   return (
     <div className="min-h-screen bg-secondary bg-gradient-to-br from-secondary to-primaryDark text-textInverted flex justify-center items-center p-4">
       <div className="w-full max-w-md bg-bgCard/95 backdrop-blur-sm rounded-card shadow-lg p-6 sm:p-8 border border-borderDefault">
-        <h2 className="mb-6 text-center text-2xl font-bold text-textPrimary">Forgot Password</h2>
+        <h2 className="mb-6 text-center text-2xl font-bold text-textPrimary">
+          Forgot Password
+        </h2>
 
         {/* Toggle buttons */}
         <div className="flex justify-center gap-3 mb-5">
@@ -94,7 +99,9 @@ const ForgotPassword = () => {
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter your email"
               />
-              {error && <p className="text-danger mt-1 text-sm text-center">{error}</p>}
+              {error && (
+                <p className="text-danger mt-1 text-sm text-center">{error}</p>
+              )}
             </>
           ) : (
             <>
@@ -106,8 +113,12 @@ const ForgotPassword = () => {
                 placeholder="Enter your 10-digit mobile number"
                 maxLength={10}
               />
-              <small className="text-textMuted text-xs mb-2">Must be 10 digits</small>
-              {error && <p className="text-danger mt-1 text-sm text-center">{error}</p>}
+              <small className="text-textMuted text-xs mb-2">
+                Must be 10 digits
+              </small>
+              {error && (
+                <p className="text-danger mt-1 text-sm text-center">{error}</p>
+              )}
             </>
           )}
 
@@ -123,7 +134,9 @@ const ForgotPassword = () => {
         {toast.show && (
           <div
             className={`absolute -top-4 left-1/2 -translate-x-1/2 w-[90%] sm:w-[80%] rounded-md shadow-md p-3 flex items-center justify-between ${
-              toast.type === "success" ? "bg-success text-textInverted" : "bg-danger text-textInverted"
+              toast.type === "success"
+                ? "bg-success text-textInverted"
+                : "bg-danger text-textInverted"
             }`}
           >
             <span className="font-semibold">{toast.message}</span>

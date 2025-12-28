@@ -1,0 +1,20 @@
+[
+  {
+    "renewalId": "REN-7001",
+    "policyId": "CAR-1001",
+    "renewalDate": "2025-06-30",
+    "status": "UPCOMING"
+  },
+  {
+    "renewalId": "REN-7002",
+    "policyId": "CAR-1002",
+    "renewalDate": "2025-01-15",
+    "status": "EXPIRED"
+  },
+  {
+    "renewalId": "REN-7003",
+    "policyId": "CAR-1003",
+    "renewalDate": "2025-09-01",
+    "status": "UPCOMING"
+  }
+]

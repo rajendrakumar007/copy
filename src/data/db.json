@@ -17,6 +17,14 @@
       "password": "U2F0eWFAMTIz",
       "contact": "9937310790",
       "id": 2
+    },
+    {
+      "firstName": "Bruce",
+      "middleName": "Wayne",
+      "lastName": "Alfred",
+      "contact": "9390786764",
+      "email": "brucewayne@gmail.com",
+      "id": 3
     }
   ]
 }

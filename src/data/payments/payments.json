@@ -1,0 +1,23 @@
+[
+  {
+    "paymentId": "PAY-5001",
+    "policyId": "CAR-1001",
+    "amount": 6499,
+    "paymentDate": "2024-06-30",
+    "paymentStatus": "PAID"
+  },
+  {
+    "paymentId": "PAY-5002",
+    "policyId": "CAR-1003",
+    "amount": 1299,
+    "paymentDate": "2024-09-01",
+    "paymentStatus": "PAID"
+  },
+  {
+    "paymentId": "PAY-5003",
+    "policyId": "CAR-1002",
+    "amount": 4199,
+    "paymentDate": null,
+    "paymentStatus": "UNPAID"
+  }
+]

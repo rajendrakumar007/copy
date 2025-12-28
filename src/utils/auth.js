@@ -109,7 +109,7 @@ export const updateUserProfile = async (email, updates) => {
   if (updates.email !== undefined) payload.email = updates.email;
 
   const res = await fetch(`${API_BASE}/users/${user.id}`, {
-    method: "PATCH",
+    method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(payload),
   });

@@ -1,4 +1,3 @@
-
 import Navbar from "../../Components/Navbar";
 import Footer from "../../Components/Footer";
 import { FaArrowRight } from "react-icons/fa";
@@ -15,9 +14,10 @@ const Home = () => {
   return (
     <>
       <Navbar />
-      
+
       {/* HERO SECTION */}
-      <section className="py-12 bg-primaryGradient text-textInverted">
+      <section className="py-12 bg-primaryLight dark:bg-non ">
+        {/* <div className="bg-transparent dark:bg-secondary text-textInverted"> */}
         <div className="max-w-7xl mx-auto px-4 py-12">
           <h1 className="font-bold text-4xl md:text-5xl mb-3">
             Insurance, built for everyday life
@@ -94,7 +94,6 @@ const Home = () => {
                 >
                   Read Their Story
                 </Link>
-
               </div>
 
               <div className="lg:col-span-4 text-center">
@@ -106,6 +105,7 @@ const Home = () => {
             </div>
           </div>
         </div>
+        {/* </div> */}
       </section>
 
       <Footer />
@@ -155,4 +155,4 @@ const SmallCard = ({ title, desc, img, to }) => {
 };
 
 export default Home;
-``
+``;
